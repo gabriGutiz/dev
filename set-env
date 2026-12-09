@@ -36,6 +36,7 @@ copy() {
 
 update_files $dev_env_home/env/.config ~/.config
 update_files $dev_env_home/env/.local $HOME/.local
+update_files $dev_env_home/home $HOME
 
 copy $dev_env_home/env/.zsh_profile $HOME/.zsh_profile
 copy $dev_env_home/env/.zshrc $HOME/.zshrc
