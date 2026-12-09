@@ -1,7 +1,7 @@
 # Run `ghostty +show-config --default --docs` to view a list of
 # all available config options and their default values.
 
-theme = Rose Pine Moon
+theme = rose-pine-moon # from https://github.com/rose-pine/ghostty/blob/main/dist/rose-pine-moon
 background = 000000
 background-opacity = 0.85
 background-blur = false
